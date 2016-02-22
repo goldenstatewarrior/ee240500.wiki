@@ -1,1 +1,1 @@
-Welcome to the ee240500 wiki!
+# Lab2 Preview Report 
