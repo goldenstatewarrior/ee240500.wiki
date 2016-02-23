@@ -33,4 +33,10 @@
 
   不了解TFTP和FTP的差別,還有對kermit檔案傳輸協議還是不太清楚
 
-  
+### OS kernel and file system
+
+* **Introduction**  
+
+  **OS kernel**
+
+  kernel是作業系統裡重要的中樞部分,主管著硬體控制、記憶體管理、行程通訊、網路協定、檔案系統等,kernel是作業系統裡重要元件的集合中心，在作業系統進行任何動作都會與之有關。
