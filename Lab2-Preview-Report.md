@@ -31,4 +31,6 @@
 
 * **Questions about the topic or our lab**
 
+  不了解TFTP和FTP的差別,還有對kermit檔案傳輸協議還是不太清楚
+
   
