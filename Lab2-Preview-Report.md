@@ -40,3 +40,15 @@
   **OS kernel**
 
   kernel是作業系統裡重要的中樞部分,主管著硬體控制、記憶體管理、行程通訊、網路協定、檔案系統等,kernel是作業系統裡重要元件的集合中心，在作業系統進行任何動作都會與之有關。
+
+  **file system**
+ 
+  儲存和組織電腦檔案和資料的方法,可以存放檔案及取回檔案的系統。
+
+* **Related parts of our lab**  
+
+  我們將安裝kernel,且了解怎麼運作file system。
+
+* **Questions about the topic or our lab**
+
+ 對CPU 和 OS kernel 的差別還不是很懂。
