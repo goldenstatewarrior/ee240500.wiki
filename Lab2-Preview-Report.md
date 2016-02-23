@@ -18,8 +18,17 @@
 
  **kermit**
 
+ 檔案運輸協議，用於在PC之間交換檔案的一種簡單的檔案運輸協議。
+
+ **TFTP server**
+
+  有時候臨時需要暫時性的分享檔案，就可以使用 TFTP Server,提供 kernel file 下載
  
 
 * **Related parts of our lab**  
+
+  我們會安裝U-boot在板子的Flash memory上,並利用U-boot進行讀寫,且利用 TFTP server 下載檔案
+
+* **Questions about the topic or our lab**
 
   
